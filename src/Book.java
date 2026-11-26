@@ -8,14 +8,27 @@ public class Book {
     String title;
     String author;
     int year;
+    boolean avaliable = true;
 
     // TODO 2: void printInfo()      prints exactly: Java Basics by Suda (2024)
     void printInfo() {
         System.out.println(title + " by " + author + " (" + year + ")");
     }
+
     // TODO 3: boolean isAvailable() returns available
+    boolean isAvaliable() {
+        return avaliable;
+    }
+
     // TODO 4: void borrow()         sets available to false
+    void borrow() {
+        avaliable = false;
+    }
+
     // TODO 5: void returnBook()     sets available to true
+    void returnBook() {
+        avaliable = true;
+    }
 
     // ===== Part B - Lesson 2 (Task 4) =====
     // TODO 6: Book(String isbn, String title, String author, int year)
