@@ -45,11 +45,30 @@ public class Shop {
     //         }
     //         return ___;                            // nothing matched
     //     }
+    Product findByCode(String code) {
+        for (int i = 0; i < count; i++) {
+            if (items[i].code.equals(code)) {
+                return items[i];
+            }
+        }
+        return null;                            // nothing matched
+    }
+
     // TODO 6: void printAll()                call printInfo() on each item - loop only to count
     //     Use the same for loop as TODO 4. Inside it, call printInfo() on items[i].
     //     Loop to count, NOT items.length (empty slots are null -> NullPointerException).
+    void printAll() {
+        for (int i = 0; i < count; i++) {
+            items[i].printInfo();
+        }
+    }
+
     // TODO 7: void printSummary()            prints exactly two lines:
     //                                        Shop: <name> (<count> products)
     //                                        Total stock value: <value> THB
     //     Hint: for <value>, call your own method totalStockValue().
+    void printSummary() {
+        System.out.println("Shop: " + name + " (" + count + " products)");
+        System.out.println("Total stock value: " + totalStockValue() + " THB");
+    }
 }

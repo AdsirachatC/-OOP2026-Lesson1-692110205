@@ -33,8 +33,23 @@ public class Book {
     // ===== Part B - Lesson 2 (Task 4) =====
     // TODO 6: Book(String isbn, String title, String author, int year)
     //         use this.field = field; available is true
+    Book(String isbn, String title, String author, int year) {
+        this.isbn = isbn;
+        this.title = title;
+        this.author = author;
+        this.year = year;
+        avaliable = true;
+    }
+
     // TODO 7: Book(String title, String author, int year)
     //         isbn is "N/A" - call this(...) on the first line
+    Book(String title, String author, int year) {
+        this("N/A", title, author, year);
+    }
+
     // TODO 8: Book()
     //         this("N/A", "Untitled", "Unknown", 0)
+    Book() {
+        this("N/A", "Untitled", "Unknown", 0);
+    }
 }
