@@ -13,7 +13,7 @@ public class Shop {
     Shop(String name) {
         items = new Product[5];
         count = 0;
-        name = this.name;
+        this.name = name;
     }
 
     // TODO 3: boolean addProduct(Product p)  put p at items[count], count++, return true

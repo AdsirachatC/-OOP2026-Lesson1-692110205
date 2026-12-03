@@ -1,31 +1,32 @@
 
 public class Product {
+
     // ===== Part A - Lesson 1 (Task 3) =====
     // Do NOT write a constructor in Part A.
-
     // TODO 1: fields - String code, name; double price; int stock; String category
-    String code;
-    String name;
+    String code, name;
     double price;
     int stock;
-    String catagory;
+    String category;
 
     // TODO 2: void printInfo()          prints exactly: P001 Notebook - 59.5 THB (stock: 20)
     void printInfo() {
-        System.out.println(code + " " + name + " - " + price + " THB " + "(stock: " + stock + ")");
+        System.out.println(code + " " + name + " - " + price + " THB " + "(" + "stock: " + stock + ") ");
     }
 
     // TODO 3: boolean isInStock()       true when stock > 0
     boolean isInStock() {
-        return stock > 0;
+        if (stock > 0) {
+            return true;
+        }
+        return false;
     }
 
     // TODO 4: void sell(int quantity)   stock -= quantity, only if 0 < quantity <= stock
     void sell(int quantity) {
-        if (quantity > 0 && quantity <= stock) {
+        if (0 < quantity && quantity <= stock) {
             stock -= quantity;
         }
-
     }
 
     // TODO 5: double totalValue()       returns price * stock
@@ -41,7 +42,7 @@ public class Product {
         this.name = name;
         this.price = price;
         this.stock = stock;
-        this.catagory = category;
+        this.category = category;
     }
 
     // TODO 7: Product(String code, String name, double price)
@@ -51,7 +52,7 @@ public class Product {
     }
 
     // TODO 8: Product()
-    //         this("P000", "Unnamed", 0.0)
+    //         this("P000 ", "Unnamed", 0.0)
     Product() {
         this("P000", "Unnamed", 0.0);
     }
